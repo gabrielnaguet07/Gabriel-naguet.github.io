@@ -3,128 +3,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel Naguet — Portfolio Réseaux & Télécoms</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Gabriel Naguet — Réseaux, Cybersécurité & Dev</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="selection-langue">
-        <button type="button" class="btn-langue actif" id="bouton-fr" title="Français">
-            <img src="francais.png" alt="Français" class="drapeau">
-        </button>
-        <button type="button" class="btn-langue" id="bouton-en" title="English">
-            <img src="anglais.png" alt="English" class="drapeau">
-        </button>
+    <!-- BARRE DE NAVIGATION FLOTTANTE -->
+    <nav class="barre-nav">
+        <span class="logo-terminal">~/gabriel-naguet</span>
+        <div class="liens-nav">
+            <a href="#apropos" class="fr">Profil</a>
+            <a href="#apropos" class="en">Profile</a>
+            <a href="#competences" class="fr">Compétences</a>
+            <a href="#competences" class="en">Skills</a>
+            <a href="#projets" class="fr">Projets</a>
+            <a href="#projets" class="en">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="selection-langue">
+            <button type="button" class="btn-langue actif" id="bouton-fr" title="Français">
+                <img src="francais.png" alt="Français" class="drapeau">
+            </button>
+            <button type="button" class="btn-langue" id="bouton-en" title="English">
+                <img src="anglais.png" alt="English" class="drapeau">
+            </button>
+        </div>
+    </nav>
+
+    <!-- MISE EN PAGE 2 COLONNES -->
+    <div class="grille-principale">
+
+        <!-- COLONNE GAUCHE : CARTE D'IDENTITÉ FIXE -->
+        <aside class="colonne-gauche">
+            <div class="carte-profil">
+                <div class="cadre-photo">
+                    <img src="moi.jpg" alt="Gabriel Naguet" class="photo-profil">
+                </div>
+                <h1>Gabriel Naguet</h1>
+                <p class="role fr">Étudiant BUT Réseaux & Télécoms</p>
+                <p class="role en">Networks & Telecoms Student</p>
+                <p class="lieu">📍 IUT de Béziers, France</p>
+
+                <div class="statut-disponibilite">
+                    <span class="point-pulsant"></span>
+                    <span class="fr">Ouvert aux opportunités R&T / Cyber</span>
+                    <span class="en">Open to Network / Cyber opportunities</span>
+                </div>
+
+                <div class="boutons-profil">
+                    <a href="mailto:gabrielnaguet07@gmail.com" class="btn-emeraude fr">Envoyer un email</a>
+                    <a href="mailto:gabrielnaguet07@gmail.com" class="btn-emeraude en">Send an email</a>
+                    <a href="https://linkedin.com/in/gabriel-naguet-a4b05538b" target="_blank" rel="noopener" class="btn-contour">LinkedIn ↗</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- COLONNE DROITE : CONTENU PRINCIPAL -->
+        <main class="colonne-droite">
+
+            <!-- À PROPOS -->
+            <section class="bloc" id="apropos">
+                <div class="entete-section">
+                    <span class="numero">01.</span>
+                    <h2 class="fr">À propos de moi</h2>
+                    <h2 class="en">About me</h2>
+                </div>
+                <p class="fr">Passionné par les mathématiques et l'informatique, j'ai développé une solide base en programmation et en administration des infrastructures réseau. Cette double approche me permet d'analyser et de résoudre des problèmes techniques de manière structurée et créative.</p>
+                <p class="en">Passionate about mathematics and computer science, I have built a strong foundation in programming and network infrastructure administration. This dual approach enables me to analyze and solve technical problems in a structured and creative way.</p>
+                <p class="fr">Actuellement en formation à l'IUT de Béziers, j'approfondis mes connaissances en architecture réseau, systèmes Linux et cybersécurité afin de concevoir des solutions fiables et performantes.</p>
+                <p class="en">Currently studying at the IUT of Béziers, I am deepening my expertise in network architecture, Linux systems, and cybersecurity to design reliable and efficient solutions.</p>
+            </section>
+
+            <!-- COMPÉTENCES -->
+            <section class="bloc" id="competences">
+                <div class="entete-section">
+                    <span class="numero">02.</span>
+                    <h2 class="fr">Domaines de compétences</h2>
+                    <h2 class="en">Areas of expertise</h2>
+                </div>
+
+                <div class="grille-2x2">
+                    <div class="item-skill">
+                        <div class="titre-skill">
+                            <span class="icone-code">[NET]</span>
+                            <h3 class="fr">Architecture Réseaux</h3>
+                            <h3 class="en">Network Architecture</h3>
+                        </div>
+                        <p class="fr">Plan d'adressage IPv4/IPv6, découpage en sous-réseaux, routage et simulation sous Cisco Packet Tracer.</p>
+                        <p class="en">IPv4/IPv6 addressing plans, subnetting, routing, and simulation using Cisco Packet Tracer.</p>
+                    </div>
+
+                    <div class="item-skill">
+                        <div class="titre-skill">
+                            <span class="icone-code">[SYS]</span>
+                            <h3 class="fr">Administration Linux</h3>
+                            <h3 class="en">Linux Administration</h3>
+                        </div>
+                        <p class="fr">Maîtrise du terminal, gestion des droits, automatisation shell et déploiement de services réseau.</p>
+                        <p class="en">Command-line proficiency, permissions management, shell automation, and network services deployment.</p>
+                    </div>
+
+                    <div class="item-skill">
+                        <div class="titre-skill">
+                            <span class="icone-code">[DEV]</span>
+                            <h3 class="fr">Programmation Python</h3>
+                            <h3 class="en">Python Programming</h3>
+                        </div>
+                        <p class="fr">Écriture de scripts d'automatisation, algorithmique appliquée et manipulation de données.</p>
+                        <p class="en">Writing automation scripts, applied algorithms, and data processing.</p>
+                    </div>
+
+                    <div class="item-skill">
+                        <div class="titre-skill">
+                            <span class="icone-code">[WEB]</span>
+                            <h3 class="fr">Développement Web</h3>
+                            <h3 class="en">Web Development</h3>
+                        </div>
+                        <p class="fr">Création d'interfaces modernes, responsives et interactives en HTML5, CSS3 et JavaScript.</p>
+                        <p class="en">Building modern, responsive, and interactive interfaces with HTML5, CSS3, and JavaScript.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJETS & FORMATION -->
+            <section class="bloc" id="projets">
+                <div class="entete-section">
+                    <span class="numero">03.</span>
+                    <h2 class="fr">Projets & Parcours</h2>
+                    <h2 class="en">Projects & Education</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="etape">
+                        <span class="badge-annee">BUT R&T — IUT de Béziers</span>
+                        <h3 class="fr">SAÉ 1.04 — Se présenter sur Internet</h3>
+                        <h3 class="en">SAÉ 1.04 — Online Portfolio</h3>
+                        <p class="fr">Conception d'une identité numérique professionnelle, développement complet d'un site bilingue (FR/EN) et mise en production sur GitHub Pages.</p>
+                        <p class="en">Design of a professional digital identity, full development of a bilingual website (FR/EN), and deployment on GitHub Pages.</p>
+                    </div>
+
+                    <div class="etape">
+                        <span class="badge-annee">Travaux Pratiques Réseaux</span>
+                        <h3 class="fr">Architecture & Interconnexion Cisco</h3>
+                        <h3 class="en">Cisco Architecture & Interconnection</h3>
+                        <p class="fr">Configuration de commutateurs et routeurs, mise en place de VLANs et tests de connectivité de bout en bout.</p>
+                        <p class="en">Configuration of switches and routers, VLAN setup, and end-to-end connectivity testing.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section class="bloc" id="contact">
+                <div class="entete-section">
+                    <span class="numero">04.</span>
+                    <h2 class="fr">Contact</h2>
+                    <h2 class="en">Get in touch</h2>
+                </div>
+                <p class="fr">Vous souhaitez échanger autour d'un projet, d'un stage ou d'une alternance ? Retrouvez-moi directement via :</p>
+                <p class="en">Would you like to discuss a project, an internship, or an apprenticeship? Reach out directly via:</p>
+                <div class="grille-contact">
+                    <a href="mailto:gabrielnaguet07@gmail.com" class="boite-contact">
+                        <span class="label-contact">EMAIL</span>
+                        <span class="valeur-contact">gabrielnaguet07@gmail.com</span>
+                    </a>
+                    <a href="https://linkedin.com/in/gabriel-naguet-a4b05538b" target="_blank" rel="noopener" class="boite-contact">
+                        <span class="label-contact">LINKEDIN</span>
+                        <span class="valeur-contact">Gabriel Naguet ↗</span>
+                    </a>
+                </div>
+            </section>
+
+        </main>
     </div>
-
-    <main class="conteneur">
-        
-        <!-- EN-TÊTE -->
-        <header class="boite entete">
-            <div class="badge-statut">
-                <span class="point-vert"></span>
-                <span class="fr">BUT Réseaux & Télécommunications — IUT de Béziers</span>
-                <span class="en">Networks & Telecommunications — IUT of Béziers</span>
-            </div>
-            <img src="moi.jpg" alt="Photo de Gabriel Naguet" class="photo-profil">
-            <h1>Gabriel Naguet</h1>
-            <p class="sous-titre fr">Étudiant en Réseaux, Cybersécurité & Développement</p>
-            <p class="sous-titre en">Networks, Cybersecurity & Development Student</p>
-            <div class="actions-entete">
-                <a href="#contact" class="bouton-principal fr">Me contacter</a>
-                <a href="#contact" class="bouton-principal en">Contact me</a>
-                <a href="https://linkedin.com/in/gabriel-naguet-a4b05538b" target="_blank" rel="noopener" class="bouton-secondaire">LinkedIn ↗</a>
-            </div>
-        </header>
-
-        <!-- À PROPOS -->
-        <section class="boite">
-            <h2 class="fr">À propos de moi</h2>
-            <h2 class="en">About me</h2>
-            <p class="fr">Passionné par les mathématiques et l'informatique, j'ai développé une solide base en programmation et en administration réseau, ce qui me permet de résoudre des problèmes techniques de manière structurée et créative. Mon intérêt pour ces disciplines me pousse à approfondir mes connaissances et à explorer les infrastructures modernes afin de concevoir des solutions fiables et performantes.</p>
-            <p class="en">Passionate about mathematics and computer science, I have developed a strong foundation in programming and network administration, allowing me to solve technical problems in a structured and creative way. My interest in these fields drives me to deepen my knowledge and explore modern infrastructures to build reliable and efficient solutions.</p>
-        </section>
-
-        <!-- COMPÉTENCES -->
-        <section class="boite">
-            <h2 class="fr">Compétences techniques</h2>
-            <h2 class="en">Technical skills</h2>
-            
-            <div class="grille-competences">
-                <div class="carte-competence">
-                    <h3 class="fr">Architecture Réseaux</h3>
-                    <h3 class="en">Network Architecture</h3>
-                    <p class="fr">Adressage IP, sous-réseaux, routage, commutation et simulation sous Cisco Packet Tracer.</p>
-                    <p class="en">IP addressing, subnetting, routing, switching, and simulation with Cisco Packet Tracer.</p>
-                    <div class="tags"><span>IPv4/IPv6</span><span>Cisco</span><span>Packet Tracer</span></div>
-                </div>
-
-                <div class="carte-competence">
-                    <h3 class="fr">Administration Système</h3>
-                    <h3 class="en">System Administration</h3>
-                    <p class="fr">Gestion d'environnements Linux, ligne de commande, droits utilisateurs et services réseau.</p>
-                    <p class="en">Linux environment management, command line, user permissions, and network services.</p>
-                    <div class="tags"><span>Linux</span><span>Bash</span><span>SSH</span></div>
-                </div>
-
-                <div class="carte-competence">
-                    <h3 class="fr">Programmation & Scripts</h3>
-                    <h3 class="en">Programming & Scripting</h3>
-                    <p class="fr">Automatisation de tâches, algorithmique et traitement de données.</p>
-                    <p class="en">Task automation, algorithms, and data processing.</p>
-                    <div class="tags"><span>Python</span><span>Scripts</span></div>
-                </div>
-
-                <div class="carte-competence">
-                    <h3 class="fr">Développement Web</h3>
-                    <h3 class="en">Web Development</h3>
-                    <p class="fr">Conception d'interfaces web responsives et dynamiques.</p>
-                    <p class="en">Design of responsive and dynamic web interfaces.</p>
-                    <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJETS / SAÉ -->
-        <section class="boite">
-            <h2 class="fr">Projets académiques (SAÉ)</h2>
-            <h2 class="en">Academic projects</h2>
-            <div class="liste-projets">
-                <div class="projet">
-                    <h3 class="fr">Se présenter sur Internet (SAÉ 1.04)</h3>
-                    <h3 class="en">Building an Online Presence (SAÉ 1.04)</h3>
-                    <p class="fr">Conception, développement et déploiement d'un portfolio bilingue hébergé sur GitHub Pages.</p>
-                    <p class="en">Design, development, and deployment of a bilingual portfolio hosted on GitHub Pages.</p>
-                </div>
-                <div class="projet">
-                    <h3 class="fr">Initiation aux réseaux d'entreprise</h3>
-                    <h3 class="en">Enterprise Network Fundamentals</h3>
-                    <p class="fr">Conception d'un plan d'adressage IP et configuration d'équipements d'interconnexion sous Packet Tracer.</p>
-                    <p class="en">Design of an IP addressing scheme and configuration of network devices using Packet Tracer.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <footer class="boite" id="contact">
-            <h2 class="fr">Me contacter</h2>
-            <h2 class="en">Contact me</h2>
-            <p class="fr">N'hésitez pas à me contacter pour toute opportunité de stage, d'alternance ou d'échange technique :</p>
-            <p class="en">Feel free to reach out for any internship, apprenticeship, or technical discussion:</p>
-            <div class="liens-contact">
-                <a href="mailto:gabrielnaguet07@gmail.com" class="carte-lien">
-                    <strong>Email</strong>
-                    <span>gabrielnaguet07@gmail.com</span>
-                </a>
-                <a href="https://linkedin.com/in/gabriel-naguet-a4b05538b" target="_blank" rel="noopener" class="carte-lien">
-                    <strong>LinkedIn</strong>
-                    <span>gabriel-naguet ↗</span>
-                </a>
-            </div>
-        </footer>
-
-    </main>
 
     <script>
         const btnFr = document.getElementById('bouton-fr');
@@ -141,7 +192,6 @@
             document.documentElement.lang = lang;
         }
 
-        // Initialisation en français
         changerLangue('fr');
 
         btnFr.addEventListener('click', () => changerLangue('fr'));
