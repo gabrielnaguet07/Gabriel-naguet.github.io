@@ -28,6 +28,15 @@ body {
     min-height: 100vh;
 }
 
+code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    background: rgba(16, 185, 129, 0.14);
+    color: var(--emeraude-clair);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
 /* BARRE DE NAVIGATION */
 .barre-nav {
     max-width: 1120px;
